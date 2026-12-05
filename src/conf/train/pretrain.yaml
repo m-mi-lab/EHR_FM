@@ -1,0 +1,13 @@
+epochs: 500
+patience: 5
+lr_patience: 3
+lr: 3.0e-4
+min_lr: 1.0e-5
+warmup: 500
+beta2: 0.95
+adam_eps: 1.0e-8
+amp: 1
+seed: 1234
+tokens_per_step: 32768
+log_every: 200
+val_every: 1000

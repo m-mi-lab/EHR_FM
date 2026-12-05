@@ -1,0 +1,7 @@
+id: C1
+regime: MNAR
+eligible: content
+score: repeat
+beta: 4.0
+description: >-
+  Content tokens are removed with a probability that rises with the number of earlier tokens of the same code in the record, capped at five.

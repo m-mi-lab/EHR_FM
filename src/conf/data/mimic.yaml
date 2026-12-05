@@ -1,0 +1,8 @@
+raw_dir: ${oc.env:MIMICIV_RAW_DIR,data/mimic-iv}
+data_root: ${oc.env:DATA_ROOT,data}
+tokenized_dir: ${data_root}/eic
+labels_dir: ${data_root}/labels
+checkpoints_dir: ${data_root}/models
+sweeps_dir: ${data_root}/results/missingness
+predictions_dir: ${oc.env:PREDICTIONS_DIR,predictions}
+results_dir: ${oc.env:RESULTS_DIR,results}

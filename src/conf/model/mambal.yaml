@@ -1,0 +1,14 @@
+family: Mamba
+label: Mamba 328M
+architecture: mamba
+parameters_million: 328.1
+context: 2048
+d: 1024
+layers: 48
+heads: 16
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 2
+amp_dtype: bfloat16
+pretrain_gpu_gb: 20
+eval_batch_size: 8

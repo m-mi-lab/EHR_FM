@@ -1,0 +1,8 @@
+epochs: 8
+patience: 2
+lr: 5.0e-5
+batch_size: 64
+accum: 1
+dropout: 0.1
+amp: 1
+seed: 1234

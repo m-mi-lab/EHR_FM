@@ -1,0 +1,7 @@
+id: C2
+regime: MNAR
+eligible: lab_valued
+score: low_value
+beta: 4.0
+description: >-
+  Laboratory tokens that carry a value decile are removed with a probability that falls with the decile.

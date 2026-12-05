@@ -1,0 +1,14 @@
+family: BiLSTM
+label: BiLSTM 10M
+architecture: bilstm
+parameters_million: 10.3
+context: 512
+d: 512
+layers: 4
+heads: 8
+dropout: 0.1
+weight_decay: 0.01
+batch_size: 64
+amp_dtype: float16
+pretrain_gpu_gb: 5
+eval_batch_size: 64

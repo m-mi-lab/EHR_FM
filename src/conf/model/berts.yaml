@@ -1,0 +1,14 @@
+family: BERT
+label: BERT 29M
+architecture: bert
+parameters_million: 29.2
+context: 512
+d: 512
+layers: 8
+heads: 8
+dropout: 0.1
+weight_decay: 0.01
+batch_size: 64
+amp_dtype: float16
+pretrain_gpu_gb: 8
+eval_batch_size: 64

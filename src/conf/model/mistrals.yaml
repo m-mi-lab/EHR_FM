@@ -1,0 +1,14 @@
+family: Mistral
+label: Mistral 34M
+architecture: mistral
+parameters_million: 34.4
+context: 2048
+d: 512
+layers: 8
+heads: 8
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 16
+amp_dtype: float16
+pretrain_gpu_gb: 6
+eval_batch_size: 16

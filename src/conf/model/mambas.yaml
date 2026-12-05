@@ -1,0 +1,14 @@
+family: Mamba
+label: Mamba 31M
+architecture: mamba
+parameters_million: 31.1
+context: 2048
+d: 512
+layers: 16
+heads: 8
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 16
+amp_dtype: bfloat16
+pretrain_gpu_gb: 5
+eval_batch_size: 16

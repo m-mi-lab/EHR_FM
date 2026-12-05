@@ -1,0 +1,14 @@
+family: GPT-2
+label: GPT-2 310M
+architecture: gpt2
+parameters_million: 310.4
+context: 1024
+d: 1024
+layers: 24
+heads: 16
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 8
+amp_dtype: float16
+pretrain_gpu_gb: 20
+eval_batch_size: 16

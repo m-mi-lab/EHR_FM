@@ -1,0 +1,8 @@
+id: A3
+regime: MCAR
+eligible: content
+score: none
+beta: 0.0
+mean_run: 5
+description: >-
+  The same share of content tokens is removed in contiguous runs with a mean length of five tokens.

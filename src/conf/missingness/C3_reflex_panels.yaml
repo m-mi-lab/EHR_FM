@@ -1,0 +1,7 @@
+id: C3
+regime: MNAR
+eligible: micro_ab
+score: reflex
+beta: 4.0
+description: >-
+  Antibiotic-sensitivity tokens are removed, preferably where an organism token precedes them in the record.

@@ -1,0 +1,14 @@
+family: Mamba
+label: Mamba 97M
+architecture: mamba
+parameters_million: 96.6
+context: 2048
+d: 768
+layers: 24
+heads: 12
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 4
+amp_dtype: bfloat16
+pretrain_gpu_gb: 8
+eval_batch_size: 16

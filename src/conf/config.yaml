@@ -1,0 +1,40 @@
+tasks:
+  - mortality
+  - los_gt_7d
+  - readmit_30d
+task_labels:
+  mortality: Mortality
+  los_gt_7d: LOS > 7 d
+  readmit_30d: Readmission
+models:
+  - bilstms
+  - bilstm
+  - bilstml
+  - berts
+  - bert
+  - bertl
+  - gpt2s
+  - gpt2
+  - gpt2l
+  - mistrals
+  - mistral
+  - mambas
+  - mamba
+  - mambal
+removal:
+  orders: [A1, A3, C1, B1, C2, C3]
+  fractions: [0.1, 0.25, 0.5, 0.75, 0.9]
+  draws: 3
+sample:
+  admissions: 8000
+  resamples: 2000
+paired:
+  cells: [[A1, 0.0], [A1, 0.5], [A1, 0.9], [A1, 1.0], [A3, 0.9], [C1, 0.9]]
+refilled:
+  fractions: [0.5, 0.9]
+window_length:
+  models: [mistrals, mistral, mambas, mamba, gpt2s, bilstms, bilstm, berts, bert]
+  cut_to: 512
+  admissions: 8000
+  seed: 2026
+  fractions: [0.0, 0.9]

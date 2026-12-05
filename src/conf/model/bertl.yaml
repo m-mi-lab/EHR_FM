@@ -1,0 +1,18 @@
+family: BERT
+label: BERT 310M
+architecture: bert
+parameters_million: 310.4
+context: 512
+d: 1024
+layers: 24
+heads: 16
+dropout: 0.1
+weight_decay: 0.01
+batch_size: 32
+amp_dtype: bfloat16
+pretrain_gpu_gb: 22
+eval_batch_size: 32
+pretrain:
+  lr: 5.0e-5
+  warmup: 2000
+  adam_eps: 1.0e-6

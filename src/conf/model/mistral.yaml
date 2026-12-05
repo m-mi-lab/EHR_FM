@@ -1,0 +1,14 @@
+family: Mistral
+label: Mistral 109M
+architecture: mistral
+parameters_million: 108.7
+context: 2048
+d: 768
+layers: 12
+heads: 12
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 8
+amp_dtype: float16
+pretrain_gpu_gb: 15
+eval_batch_size: 8

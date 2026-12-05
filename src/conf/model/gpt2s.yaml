@@ -1,0 +1,14 @@
+family: GPT-2
+label: GPT-2 91M
+architecture: gpt2
+parameters_million: 91.1
+context: 1024
+d: 768
+layers: 12
+heads: 12
+dropout: 0.3
+weight_decay: 0.1
+batch_size: 4
+amp_dtype: float16
+pretrain_gpu_gb: 7
+eval_batch_size: 32

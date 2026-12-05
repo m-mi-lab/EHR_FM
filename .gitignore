@@ -1,0 +1,13 @@
+/predictions/
+/results/
+/logs/
+/data/
+outputs/
+mlruns/
+mlflow.db
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.vscode/
